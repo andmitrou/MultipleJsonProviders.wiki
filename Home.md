@@ -12,7 +12,7 @@ The base case of Adapter Design Pattern is that it enables conversion the interf
 
 Source: http://www.dofactory.com
 
-## _MultipleJsonProviders Analysis using Adapter Pattern_
+## MultipleJsonProviders Analysis using Adapter Pattern
 <br/>
 **Target**: The Interface called **IJsonProvider**. It exposes two methods : Serialise,Deserialize that are exposed to the Client.
 <br/>
