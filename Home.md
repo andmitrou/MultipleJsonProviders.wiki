@@ -12,5 +12,9 @@ The base case of Adapter Design Pattern is that it enables conversion the interf
 
 Source: http://www.dofactory.com
 
+_MultipleJsonProviders Analysis using Adapter Pattern_
+Target: The Interface called **IJsonProvider**. It exposes two methods : Serialise,Deserialize that are exposed to the Client.
+Adapter: Is Any Class that it is located in JsonMultipleProviders.Providers namespace and implement the IJsonProvider interface.
+Adaptee: Any Json Framework that is used for serialisation, deserialisation. For example in that project it is used the embedded .net JavaScriptSeriazer and Newtonsoft.
 
 
