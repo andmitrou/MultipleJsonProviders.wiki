@@ -9,6 +9,7 @@ The base case of Adapter Design Pattern is that it enables conversion the interf
 
 
 ![Designer Pattern](http://www.dofactory.com/images/diagrams/net/adapter.gif)
+
 Source:http://www.dofactory.com
 
 
