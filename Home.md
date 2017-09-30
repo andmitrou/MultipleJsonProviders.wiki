@@ -8,7 +8,8 @@ It is developed using a Structural software design pattern called the **Adapter 
 The base case of Adapter Design Pattern is that it enables conversion the interface of a class into another interface clients expect. Adapter lets classes work together that couldn't otherwise because of incompatible interfaces.
 
 
-
+![Designer Pattern](http://www.dofactory.com/images/diagrams/net/adapter.gif)
+Source:http://www.dofactory.com
 
 
 
